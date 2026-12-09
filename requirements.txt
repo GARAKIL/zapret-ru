@@ -8,5 +8,5 @@ pydivert==4.0.1
 
 # Build tooling (used by build.bat; not required at runtime)
 nuitka==4.3.5
-zstandard==0.25.0
+zstandard==0.26.0
 ordered-set==4.1.0
